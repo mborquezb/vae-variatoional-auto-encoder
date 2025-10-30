@@ -1,3 +1,13 @@
+# project files
+.d9
+context/*
+data/Sketch_EITZ/png_w256/*
+!data/Sketch_EITZ/mapping.txt
+!data/Sketch_EITZ/train.txt
+!data/Sketch_EITZ/valid.txt
+output/*
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

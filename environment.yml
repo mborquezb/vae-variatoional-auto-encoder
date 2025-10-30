@@ -1,0 +1,39 @@
+name: mbb-cc66t-1-assignment-4
+channels:
+  - conda-forge
+  - nodefaults
+
+dependencies:
+  - python=3.11
+  - pip
+  - jupyterlab>=4
+  - ipykernel
+  - numpy>=1.26
+  - pandas>=2.0
+  - matplotlib>=3.8
+  - pillow>=10
+  - scikit-learn>=1.4
+  - scikit-image>=0.22
+  - tqdm
+  - pytorch=2.3.*
+  - torchvision=0.18.*
+  - umap-learn>=0.5
+  - opencv
+  - wget
+  - pyarrow
+  - seaborn
+  - ipywidgets
+  - torchmetrics>=1.3
+  - torchinfo
+  - pip:
+      - timm>=0.9
+      - transformers>=4.44
+      - huggingface-hub>=0.24
+      - accelerate>=0.33
+      - einops>=0.7
+      - safetensors>=0.4
+      - gdown>=4.7
+      - termcolor
+      - keras>=3.3
+      - tensorflow-macos
+      - tensorflow-metal
