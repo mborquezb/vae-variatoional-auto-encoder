@@ -30,6 +30,7 @@ conda deactivate
 conda env update --file environment.yml --prune 
 
 conda remove -n mbb-cc66t-1-assignment-4 --all    
+conda clean --all --yes 
 
 ```
 
@@ -40,48 +41,3 @@ conda remove -n mbb-cc66t-1-assignment-4 --all
 # verificación de acceso a GPU integrada al mac
 python -c "import torch; print('PyTorch:', torch.__version__); print('Torchvision:', __import__('torchvision').__version__); print('MPS available:', torch.backends.mps.is_available())"
 ```
-
-## estructura proyecto jupyter notebook
-
-<pre>
-segformer-dinov3-segmentation/
-├── .gitignore
-├── README.md
-├── environment.yml
-├── mbb-cc66t-1-assignment-4.ipynb
-├── mbb-cc66t-1-assignment-4.html
-├── src/
-│   ├── utils.py
-├── models/
-│   └── dinov3/
-│       ├── dinov3_vit7b16_pretrain_lvd1689m-a955f4ea.pth
-│       ├── dinov3_vitb16_pretrain_lvd1689m-73cec8be.pth
-│       ├── dinov3_vith16plus_pretrain_lvd1689m-7c1da9a5.pth
-│       ├── dinov3_vitl16_pretrain_lvd1689m-8aa4cbdd.pth
-│       ├── dinov3_vits16_pretrain_lvd1689m-08c60483.pth
-│       └── dinov3_vits16plus_pretrain_lvd1689m-4057cbaa.pth
-├── outputs/
-│   ├── interim/
-
-│   ├── parquets/
-│   │   ├── df_resumen_imagenes.parquet
-│   │   ├── df_resumen_prendas.parquet
-│   │   ├── df_dice_dataset.parquet
-│   │   ├── back_df_features_segformer.parquet
-│   │   └── back_df_features_dinov3.parquet
-│   └── tables/
-│       ├── mapping_etiquetas_dataset_vs_modelo.png
-│       └── mapping_etiquetas_modelo_vs_dataset.png
-├── data/
-│   ├── preprocessed/
-│   │   ├── annotations/ 
-│   │   ├── images/ 
-│   │   └── logs/ 
-│   ├── raw/
-│   │   └── modanet/
-│   │       ├── annotations-seg/
-│   │       └── images/
-│   ├── annotations-seg.tar
-│   ├── images_modanet.tar
-│   └── mike-patton.jpg  
-</pre>
